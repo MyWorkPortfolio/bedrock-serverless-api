@@ -80,3 +80,10 @@ terraform destroy
 | `outputs.tf` | Endpoint URL and function name |
 | `scripts/probe-account.sh` | Tests which Regions and services an organization account allows |
 | `docs/architecture.*` | Architecture diagram: editable draw.io source, animated SVG and GIF, static PNG |
+
+## Need this built for your project?
+
+I build and deploy serverless AI APIs on AWS with Bedrock, Lambda and Terraform, with least-privilege IAM.
+
+- [Hire me to build a generative AI API on AWS](https://www.fiverr.com/realone247/build-a-generative-ai-api-on-aws-with-amazon-bedrock-and-lambda)
+- [Hire me to deploy a serverless API with Terraform](https://www.fiverr.com/realone247/deploy-a-serverless-api-on-aws-with-lambda-api-gateway-and-terraform)
